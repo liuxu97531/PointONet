@@ -53,4 +53,4 @@ pip install tensorboard scikit-learn -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 ## Reference
-Yuxiang Weng, Xu Liu, Jiansha Lua, Wei Peng, Wen Yao. PointONet: Predicting physical fields using a PointNet-based neural operator with arbitrary sensors, arXiv preprint arXiv.
+Weng Y, Liu X, Lu J, et al. PointONet: Predicting physical fields using a PointNet-based neural operator with arbitrary sensors[J]. Computer Physics Communications, 2026: 110528.
